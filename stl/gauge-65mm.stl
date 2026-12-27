@@ -1,0 +1,198 @@
+solid SpoolCrib_mm
+ facet normal 0 0 -1
+  outer loop
+   vertex 73 8 0
+   vertex 81 0 0
+   vertex 0 0 0
+  endloop
+ endfacet
+ facet normal 0 0 1
+  outer loop
+   vertex 0 0 3
+   vertex 81 0 3
+   vertex 73 8 3
+  endloop
+ endfacet
+ facet normal 0 0 -1
+  outer loop
+   vertex 8 8 0
+   vertex 73 8 0
+   vertex 0 0 0
+  endloop
+ endfacet
+ facet normal 0 0 1
+  outer loop
+   vertex 0 0 3
+   vertex 73 8 3
+   vertex 8 8 3
+  endloop
+ endfacet
+ facet normal 0 0 -1
+  outer loop
+   vertex 8 45 0
+   vertex 8 8 0
+   vertex 0 0 0
+  endloop
+ endfacet
+ facet normal 0 0 1
+  outer loop
+   vertex 0 0 3
+   vertex 8 8 3
+   vertex 8 45 3
+  endloop
+ endfacet
+ facet normal 0 0 -1
+  outer loop
+   vertex 0 45 0
+   vertex 8 45 0
+   vertex 0 0 0
+  endloop
+ endfacet
+ facet normal 0 0 1
+  outer loop
+   vertex 0 0 3
+   vertex 8 45 3
+   vertex 0 45 3
+  endloop
+ endfacet
+ facet normal 0 0 -1
+  outer loop
+   vertex 73 45 0
+   vertex 81 45 0
+   vertex 81 0 0
+  endloop
+ endfacet
+ facet normal 0 0 1
+  outer loop
+   vertex 81 0 3
+   vertex 81 45 3
+   vertex 73 45 3
+  endloop
+ endfacet
+ facet normal 0 0 -1
+  outer loop
+   vertex 73 8 0
+   vertex 73 45 0
+   vertex 81 0 0
+  endloop
+ endfacet
+ facet normal 0 0 1
+  outer loop
+   vertex 81 0 3
+   vertex 73 45 3
+   vertex 73 8 3
+  endloop
+ endfacet
+ facet normal 0 -1 0
+  outer loop
+   vertex 0 0 0
+   vertex 81 0 0
+   vertex 81 0 3
+  endloop
+ endfacet
+ facet normal 0 -1 0
+  outer loop
+   vertex 0 0 0
+   vertex 81 0 3
+   vertex 0 0 3
+  endloop
+ endfacet
+ facet normal 1 0 0
+  outer loop
+   vertex 81 0 0
+   vertex 81 45 0
+   vertex 81 45 3
+  endloop
+ endfacet
+ facet normal 1 0 0
+  outer loop
+   vertex 81 0 0
+   vertex 81 45 3
+   vertex 81 0 3
+  endloop
+ endfacet
+ facet normal 0 1 0
+  outer loop
+   vertex 81 45 0
+   vertex 73 45 0
+   vertex 73 45 3
+  endloop
+ endfacet
+ facet normal 0 1 0
+  outer loop
+   vertex 81 45 0
+   vertex 73 45 3
+   vertex 81 45 3
+  endloop
+ endfacet
+ facet normal -1 0 0
+  outer loop
+   vertex 73 45 0
+   vertex 73 8 0
+   vertex 73 8 3
+  endloop
+ endfacet
+ facet normal -1 0 0
+  outer loop
+   vertex 73 45 0
+   vertex 73 8 3
+   vertex 73 45 3
+  endloop
+ endfacet
+ facet normal 0 1 0
+  outer loop
+   vertex 73 8 0
+   vertex 8 8 0
+   vertex 8 8 3
+  endloop
+ endfacet
+ facet normal 0 1 0
+  outer loop
+   vertex 73 8 0
+   vertex 8 8 3
+   vertex 73 8 3
+  endloop
+ endfacet
+ facet normal 1 0 0
+  outer loop
+   vertex 8 8 0
+   vertex 8 45 0
+   vertex 8 45 3
+  endloop
+ endfacet
+ facet normal 1 0 0
+  outer loop
+   vertex 8 8 0
+   vertex 8 45 3
+   vertex 8 8 3
+  endloop
+ endfacet
+ facet normal 0 1 0
+  outer loop
+   vertex 8 45 0
+   vertex 0 45 0
+   vertex 0 45 3
+  endloop
+ endfacet
+ facet normal 0 1 0
+  outer loop
+   vertex 8 45 0
+   vertex 0 45 3
+   vertex 8 45 3
+  endloop
+ endfacet
+ facet normal -1 0 0
+  outer loop
+   vertex 0 45 0
+   vertex 0 0 0
+   vertex 0 0 3
+  endloop
+ endfacet
+ facet normal -1 0 0
+  outer loop
+   vertex 0 45 0
+   vertex 0 0 3
+   vertex 0 45 3
+  endloop
+ endfacet
+endsolid SpoolCrib_mm
