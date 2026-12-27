@@ -6,6 +6,8 @@ Print a small U-shaped gauge to find out whether your filament spools will fit s
 
 **[Set your own opening and download an STL](https://spoolcrib.pages.dev/gauge/?utm_source=github&utm_medium=referral&utm_campaign=first100)** · [Compare storage boxes](https://spoolcrib.pages.dev/?utm_source=github&utm_medium=referral&utm_campaign=first100) · [Combine mixed widths](https://spoolcrib.pages.dev/mixed/?utm_source=github&utm_medium=referral&utm_campaign=first100)
 
+[Download the one-page fit sheet (PDF)](SpoolCrib-fit-sheet.pdf) for a worked four-spool example, 180 mm scale and a QR link to the planner. Use it on screen or at a makerspace. Print at actual size and verify the control length if measuring with the ruler.
+
 ## Pick the right file
 
 | Jaw opening | Overall width | Download |
