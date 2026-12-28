@@ -1,5 +1,9 @@
 # Filament spool fit kit
 
+**[Get all files in one ZIP](https://github.com/tannerd/filament-spool-width-gauge/archive/refs/tags/v1.1.0.zip)** · [Try the 19 qt example](https://spoolcrib.pages.dev/guides/sterilite-19-quart/?utm_source=github&utm_medium=referral&utm_campaign=first100)
+
+Will four 67 mm reels fit in 279.4 mm? With three 2 mm gaps and two 3 mm margins they need 280 mm, **0.6 mm more than the nominal floor length**. Check your actual rims and box before deciding.
+
 **[Print the four-reel bench sheet](four-reel-bench-sheet.svg)** · **[Open the fit matrix in CSV](fit-matrix.csv)** · [JSON data](fit-matrix.json) · [Formulas and field guide](MATRIX.md)
 
 Check 22 bins against 20 spool specifications, then measure the parts in your hands. The 440 comparisons cover three layouts per pairing. The spreadsheet, models and worksheet work offline. These are geometric estimates based on published dimensions. The kit has not been physically tested.
