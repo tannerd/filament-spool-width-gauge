@@ -1,0 +1,17 @@
+SpoolCrib / SAMLA and HDX measuring bars / 28 Dec 2026
+Personal use. Original digital prototype. No physical fit test. All units mm.
+Use a familiar rigid filament such as PLA. Flat, labels up, no supports.
+Start at 0.20 mm layers and 100% scale. Slice first. Check bed and brim space.
+Print trial, lower the socket onto the tab. Bring shoulders flush. Check 50 end to end.
+Avoid forcing it. Deburr first-layer flare. If needed tune play in the SCAD and redo the trial.
+Print plate once OR minirow + miniacross. Other STLs are optional replacements.
+Flat on a table, assemble from above. Tape the reverse if needed. Check again with a ruler.
+Four 67 mm reels on edge: 140 + 140 = 280. Five: add 69 between them for 349.
+Short bed: 71 + 69 + 69 + 71 = 280. For 349 add a third 69.
+Height or one row depth: 103 + 103 = 206. Two rows deep: 103 + 101 + 101 + 103 = 408.
+Includes 2 between reels and 3 per outside face for a 200 diameter, 67 wide reel.
+Check each axis separately at the narrowest points, with the lid and any inserts.
+Do not close a lid forcibly or leave the pieces in a working machine. Keep loose parts away from children.
+A short bar can give a false pass. A long one can give a false fail. Recheck with a ruler.
+Use the 206 disc template at actual size to check curves, then a real reel. Width and load are separate checks.
+Store examples, measurements and limitations at https://spoolcrib.pages.dev/storage/fit-bars/

@@ -1,6 +1,16 @@
 # Filament spool fit kit
 
-**[Get all files in one ZIP](https://github.com/tannerd/filament-spool-width-gauge/archive/refs/tags/v1.4.0.zip)** · [Try the 19 qt example](https://spoolcrib.pages.dev/guides/sterilite-19-quart/?utm_source=github&utm_medium=referral&utm_campaign=first100)
+**[Get all files in one ZIP](https://github.com/tannerd/filament-spool-width-gauge/archive/refs/tags/v1.5.0.zip)** · [Try the 19 qt example](https://spoolcrib.pages.dev/guides/sterilite-19-quart/?utm_source=github&utm_medium=referral&utm_campaign=first100)
+
+## Four reels or five? Print the SAMLA and HDX fit bars
+
+[Try the 50 mm joint](fit-bars/span-trial.stl) · [Full plate](fit-bars/span-plate.stl) · [All files and instructions](fit-bars/) · [Check a box](https://spoolcrib.pages.dev/storage/fit-bars/?utm_source=github&utm_medium=referral&utm_campaign=first100)
+
+![Two 140 mm ends and a 69 mm middle piece for five reels](fit-bars/assembly.png)
+
+The 149 × 151 mm plate makes seven pieces. For a smaller bed, use [compact A](fit-bars/span-minirow.stl) and [compact B](fit-bars/span-miniacross.stl) instead. Join on a flat surface from above. Check the shoulders and full length with a ruler. Use the [paper disc](fit-bars/disc-206.svg) for the corners and lid.
+
+[Read this first](fit-bars/START-HERE.txt). Personal use. Checked digitally only, with no physical bin or print test. A 67 mm rim and 200 mm diameter are examples. Measure your own spool.
 
 ## Take these two cards to the store
 
@@ -118,4 +128,4 @@ The mesh files were checked digitally for closed edges, volume and jaw width. No
 
 ![Illustrated box layout showing three 67 mm spools and the inside dimensions](three-spools.png)
 
-Made for [SpoolCrib](https://spoolcrib.pages.dev/?utm_source=github&utm_medium=referral&utm_campaign=first100). All five models are free to print for your own use. The linked site includes disclosed affiliate links. The files work offline without an account, sign-up or purchase.
+Made for [SpoolCrib](https://spoolcrib.pages.dev/?utm_source=github&utm_medium=referral&utm_campaign=first100). The width gauges and fit bars are free to print for your own use. The linked site includes disclosed affiliate links. The files work offline without an account, sign-up or purchase.
