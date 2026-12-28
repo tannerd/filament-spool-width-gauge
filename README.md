@@ -1,6 +1,12 @@
 # Filament spool fit kit
 
-**[Get all files in one ZIP](https://github.com/tannerd/filament-spool-width-gauge/archive/refs/tags/v1.5.0.zip)** · [Try the 19 qt example](https://spoolcrib.pages.dev/guides/sterilite-19-quart/?utm_source=github&utm_medium=referral&utm_campaign=first100)
+**[Get all files in one ZIP](https://github.com/tannerd/filament-spool-width-gauge/archive/refs/tags/v1.6.0.zip)** · [Try the 19 qt example](https://spoolcrib.pages.dev/guides/sterilite-19-quart/?utm_source=github&utm_medium=referral&utm_campaign=first100)
+
+## Will a rim adapter push this reel over the limit?
+
+[Compare 20 reels against dryer and storage limits](DRYERS.md) · [Save the measuring card](field-cards/measure-dryer.png) · [Measure a custom assembly](https://spoolcrib.pages.dev/accessories/?utm_source=github&utm_medium=referral&utm_campaign=first100)
+
+For a printed rim or adapter, measure the whole finished assembly across both axes. Include the values in your design notes using the template in the comparison table. Published size limits alone cannot establish that a modified reel can turn or tolerate heat.
 
 ## Four reels or five? Print the SAMLA and HDX fit bars
 
