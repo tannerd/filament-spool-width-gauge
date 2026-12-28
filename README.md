@@ -8,6 +8,12 @@ Will four 67 mm reels fit in 279.4 mm? With three 2 mm gaps and two 3 mm margins
 
 Check 22 bins against 20 spool specifications, then measure the parts in your hands. The 440 comparisons cover three layouts per pairing. The spreadsheet, models and worksheet work offline. These are geometric estimates based on published dimensions. The kit has not been physically tested.
 
+## Already have calipers?
+
+[Enter your measured width and diameter](https://spoolcrib.pages.dev/gauge/?utm_source=github&utm_medium=referral&utm_campaign=first100#gwidth). Compare the same set across the available boxes without printing a gauge. For a row of four 200 mm reels in a Sterilite 3932, reducing the width from 67 mm to 65 mm turns a 0.6 mm shortfall into 7.4 mm left along the row. Check the actual lid and walls.
+
+[Choose the five gauges on Printables](https://www.printables.com/model/1983676-filament-spool-width-gauge-for-storage-boxes-5-siz) for sorting a batch by width. These original models were created with AI assistance. The geometry is checked digitally. The models have no physical print test yet.
+
 ## At the makerspace
 
 1. Save the [bench sheet](four-reel-bench-sheet.svg) and print it on A4 or US Letter in portrait at actual size. Check its 100 mm control line. The reel sketches show measurement directions only.
