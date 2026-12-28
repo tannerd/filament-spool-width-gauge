@@ -1,6 +1,20 @@
 # Filament spool fit kit
 
-**[Get all files in one ZIP](https://github.com/tannerd/filament-spool-width-gauge/archive/refs/tags/v1.2.0.zip)** · [Try the 19 qt example](https://spoolcrib.pages.dev/guides/sterilite-19-quart/?utm_source=github&utm_medium=referral&utm_campaign=first100)
+**[Get all files in one ZIP](https://github.com/tannerd/filament-spool-width-gauge/archive/refs/tags/v1.3.0.zip)** · [Try the 19 qt example](https://spoolcrib.pages.dev/guides/sterilite-19-quart/?utm_source=github&utm_medium=referral&utm_campaign=first100)
+
+## Five shelf cards for the workbench
+
+Download the matching card or [compare all 19 calculations in a CSV](field-cards/measurements.csv). The guide links include manufacturer sources and a checker for real measurements. Allowances are adjustable, so a layout that misses our spacing rule can still fit bare rims. Check the smallest inside span and closed lid yourself.
+
+| Printable diagram | Check your own reel |
+| --- | --- |
+| [Bambu Lab](field-cards/bambu-lab-pla-basic-card.png) | [One long box or two short ones?](https://spoolcrib.pages.dev/guides/bambu-lab-pla-basic/?utm_source=github&utm_medium=referral&utm_campaign=first100) |
+| [Polymaker](field-cards/polymaker-cardboard-card.png) | [The same reel can give two answers](https://spoolcrib.pages.dev/guides/polymaker-cardboard/?utm_source=github&utm_medium=referral&utm_campaign=first100) |
+| [3D-Fuel](field-cards/3d-fuel-card.png) | [Identify the flange before stacking](https://spoolcrib.pages.dev/guides/3d-fuel/?utm_source=github&utm_medium=referral&utm_campaign=first100) |
+| [Filamentive](field-cards/filamentive-card.png) | [Can the third reel go on top?](https://spoolcrib.pages.dev/guides/filamentive/?utm_source=github&utm_medium=referral&utm_campaign=first100) |
+| [Recreus](field-cards/recreus-filaflex-card.png) | [The narrower spool is taller](https://spoolcrib.pages.dev/guides/recreus-filaflex/?utm_source=github&utm_medium=referral&utm_campaign=first100) |
+
+## Check the width by hand
 
 Will four 67 mm reels fit in 279.4 mm? With three 2 mm gaps and two 3 mm margins they need 280 mm, **0.6 mm more than the nominal floor length**. Check your actual rims and box before deciding.
 

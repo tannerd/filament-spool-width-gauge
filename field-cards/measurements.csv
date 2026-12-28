@@ -1,0 +1,20 @@
+Manufacturer,Scenario,Diameter mm,Outside width mm,Model,Wall mm,Gap mm,Extra lid depth mm,Orientation,Capacity per box,Requested,Boxes needed
+Bambu Lab,One long box,200,67,3934,3,2,0,On edge · across width,8,8,1
+Bambu Lab,Two short boxes,200,67,3933,3,2,0,On edge · along length,4,8,2
+Bambu Lab,If you own the 19 qt,200,67,3932,3,2,0,On edge · along length,3,8,3
+Polymaker,1 kg · upper limits,201,67.6,3932,3,2,0,On edge · along length,3,4,2
+Polymaker,1 kg · nominal dimensions,200,65.6,3932,3,2,0,On edge · along length,4,4,1
+Polymaker,750 g · upper limits,201,52.6,3932,3,2,0,On edge · along length,5,5,1
+Polymaker,Wider 1 kg reels · larger box,201,67.6,3933,3,2,0,On edge · along length,4,4,1
+3D-Fuel,200 × 68 mm · flat,200,68,3938,3,2,0,Flat · stacked,16,16,1
+3D-Fuel,202 × 69 mm · flat,202,69,3938,3,2,0,Flat · stacked,8,16,2
+3D-Fuel,202 × 69 mm · upright,202,69,3938,3,2,0,On edge · across width,10,16,2
+3D-Fuel,4 kg · separate box,298.5,101.6,3934,3,2,0,Flat · stacked,2,2,1
+Filamentive,Cardboard · flat,300,93,3934,3,2,0,Flat · stacked,3,3,1
+Filamentive,Recycled plastic · flat,300,100,3934,3,2,0,Flat · stacked,2,3,2
+Filamentive,Cardboard · 10 mm lid intrusion,300,93,3934,3,2,10,Flat · stacked,2,3,2
+Filamentive,Plastic · upright in 80 qt,300,100,3938,3,2,0,On edge · along length,5,3,1
+Recreus,750 g · standard spacing,203,52.5,3932,3,2,0,On edge · along length,5,5,1
+Recreus,750 g · 4 mm per face,203,52.5,3932,4,2,0,On edge · across width,3,5,2
+Recreus,1 kg · standard spacing,200,65,3932,3,2,0,On edge · along length,4,4,1
+Recreus,750 g · wider base,203,52.5,3933,3,2,0,On edge · along length,6,5,1
