@@ -1,6 +1,12 @@
 # Filament spool fit kit
 
-**[Check my reel](https://spoolcrib.pages.dev/accessories/?utm_source=github&utm_medium=referral&utm_campaign=first100)** · [20-reel table](DRYERS.md) · [Dryer CSV](https://github.com/tannerd/filament-spool-width-gauge/releases/download/v1.6.0/Dryer-fit-20-reels.csv) · [Pocket card](https://github.com/tannerd/filament-spool-width-gauge/releases/download/v1.6.0/Dryer-clearance.png) · [All print files](https://github.com/tannerd/filament-spool-width-gauge/archive/refs/tags/v1.6.0.zip)
+**[Check my reel](https://spoolcrib.pages.dev/accessories/?utm_source=github&utm_medium=referral&utm_campaign=first100)** · [20-reel table](DRYERS.md) · [Dryer CSV](https://github.com/tannerd/filament-spool-width-gauge/releases/download/v1.6.0/Dryer-fit-20-reels.csv) · [Pocket card](https://github.com/tannerd/filament-spool-width-gauge/releases/download/v1.6.0/Dryer-clearance.png) · [Original v1.6 print files](https://github.com/tannerd/filament-spool-width-gauge/archive/refs/tags/v1.6.0.zip)
+
+## Does a full-size reel clear the lid?
+
+[Build the 200 mm test reel](dry-box-test-reel/) · [Print the 1:1 half-circle](dry-box-test-reel/rim-template-200mm.pdf) · [See four related models](https://www.printables.com/@TannerDery_5939139/collections/4059006)
+
+Use two card rims and four printed spacers to test a 54 or 67 mm spool width against the guides before loading a roll. Inspired by the published limits of Printables model 97443. Static prototype only, checked digitally. The website includes disclosed affiliate links.
 
 ## Will my spool fit after I add a rim ring?
 
