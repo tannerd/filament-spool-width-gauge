@@ -17,6 +17,8 @@ Check 22 bins against 20 spool specifications, then measure the parts in your ha
 
 ## Print a width gauge
 
+![CAD projection of the 66.8 mm width gauge, showing all five available jaw sizes and the outer dimensions](width-gauge.png)
+
 Print a small U-shaped gauge to find out whether your filament spools will fit side by side in a storage bin. The opening checks the full width across both flanges. No supports are designed into the flat shape.
 
 ![A 66.8 mm gauge and a side view showing where to measure a spool](spool-width-guide.png)
