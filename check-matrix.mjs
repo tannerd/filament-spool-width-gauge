@@ -54,7 +54,7 @@ function fromModel(model) {
       bin_source: bin.src, reel_source: reel.src
     })
   }
-  return {schema_version: 1, source_snapshot: '2026-12-27', assumptions, rows}
+  return {schema_version: 1, source_snapshot: '2026-12-28', assumptions, rows}
 }
 
 // Independently count by trying whole reels one at a time in integer micrometres.
@@ -95,7 +95,7 @@ function check(matrix) {
     assert.deepEqual([r.four_row_length_left_mm,r.four_row_width_left_mm,r.four_row_height_left_mm],
       [(L - 4*R - 12000)/1000, (W - D - 6000)/1000, (H - D - 6000)/1000], key)
   }
-  assert.deepEqual([bins.size,reels.size,pairs.size], [22,20,440])
+  assert.deepEqual([bins.size,reels.size,pairs.size], [25,20,500])
   assert.equal(pairs.get('3932/b1').capacity, 3)
   assert.equal(pairs.get('3932/b1').four_row_length_left_mm, -0.6)
   assert.equal(pairs.get('3932/r1').four_row_length_left_mm, 7.4)
@@ -112,4 +112,4 @@ const saved = JSON.parse(readFileSync(jsonFile,'utf8'))
 check(saved)
 if (fromSource) assert.deepEqual(saved,fromSource)
 assert.ok(readFileSync(csvFile,'utf8').replaceAll('\r\n','\n') === csv(saved.rows), 'CSV and JSON differ')
-console.log('Verified 440 unique combinations, 1,320 layout counts and all four-reel margins.' + (fromSource ? ' Matches source model.' : ''))
+console.log('Verified 500 unique combinations, 1,500 layout counts and all four-reel margins.' + (fromSource ? ' Matches source model.' : ''))

@@ -1,6 +1,13 @@
 # Filament spool fit kit
 
-**[Get all files in one ZIP](https://github.com/tannerd/filament-spool-width-gauge/archive/refs/tags/v1.3.0.zip)** · [Try the 19 qt example](https://spoolcrib.pages.dev/guides/sterilite-19-quart/?utm_source=github&utm_medium=referral&utm_campaign=first100)
+**[Get all files in one ZIP](https://github.com/tannerd/filament-spool-width-gauge/archive/refs/tags/v1.4.0.zip)** · [Try the 19 qt example](https://spoolcrib.pages.dev/guides/sterilite-19-quart/?utm_source=github&utm_medium=referral&utm_campaign=first100)
+
+## Take these two cards to the store
+
+* **[IKEA SAMLA measuring card](ikea-samla.png)** · [6 and 12 gallon checker](https://spoolcrib.pages.dev/storage/ikea-samla/?utm_source=github&utm_medium=referral&utm_campaign=first100). Four 67 mm rims need 280 mm along the row, with 206 mm across and under the lid for a 200 mm reel. Measure inside at the narrowest point. IKEA gives overall sizes, so neither box gets a guessed capacity.
+* **[Home Depot HDX floor plans](home-depot-hdx.png)** · [14, 17 and 27 gallon calculator](https://spoolcrib.pages.dev/storage/home-depot-hdx/?utm_source=github&utm_medium=referral&utm_campaign=first100). The 999-14G-HDX can take two rows of five on paper. Lose 3 mm of usable width and the upright count drops to eight. Check the exact suffix, ribs and closed lid. All three bottom dimensions and sources are in the matrix.
+
+These illustrated examples assume stationary reels, 3 mm per face and 2 mm gaps. Verify fit and load before buying.
 
 ## Five shelf cards for the workbench
 
@@ -20,7 +27,7 @@ Will four 67 mm reels fit in 279.4 mm? With three 2 mm gaps and two 3 mm margins
 
 **[Print the four-reel bench sheet](four-reel-bench-sheet.svg)** · **[Open the fit matrix in CSV](fit-matrix.csv)** · [JSON data](fit-matrix.json) · [Formulas and field guide](MATRIX.md)
 
-Check 22 bins against 20 spool specifications, then measure the parts in your hands. The 440 comparisons cover three layouts per pairing. The spreadsheet, models and worksheet work offline. These are geometric estimates based on published dimensions. The kit has not been physically tested.
+Check 25 bins against 20 spool specifications, then measure the parts in your hands. The 500 comparisons cover three layouts per pairing. The spreadsheet, models and worksheet work offline. These are geometric estimates based on published dimensions. The kit has not been physically tested.
 
 ## Check my box before buying another
 
