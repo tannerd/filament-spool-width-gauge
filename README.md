@@ -1,12 +1,22 @@
 # Filament spool fit kit
 
-**[Get all files in one ZIP](https://github.com/tannerd/filament-spool-width-gauge/archive/refs/tags/v1.1.0.zip)** · [Try the 19 qt example](https://spoolcrib.pages.dev/guides/sterilite-19-quart/?utm_source=github&utm_medium=referral&utm_campaign=first100)
+**[Get all files in one ZIP](https://github.com/tannerd/filament-spool-width-gauge/archive/refs/tags/v1.2.0.zip)** · [Try the 19 qt example](https://spoolcrib.pages.dev/guides/sterilite-19-quart/?utm_source=github&utm_medium=referral&utm_campaign=first100)
 
 Will four 67 mm reels fit in 279.4 mm? With three 2 mm gaps and two 3 mm margins they need 280 mm, **0.6 mm more than the nominal floor length**. Check your actual rims and box before deciding.
 
 **[Print the four-reel bench sheet](four-reel-bench-sheet.svg)** · **[Open the fit matrix in CSV](fit-matrix.csv)** · [JSON data](fit-matrix.json) · [Formulas and field guide](MATRIX.md)
 
 Check 22 bins against 20 spool specifications, then measure the parts in your hands. The 440 comparisons cover three layouts per pairing. The spreadsheet, models and worksheet work offline. These are geometric estimates based on published dimensions. The kit has not been physically tested.
+
+## Check my box before buying another
+
+[Compare all spools inside a Sterilite 80 qt box](https://spoolcrib.pages.dev/compatibility/?utm_source=github&utm_medium=referral&utm_campaign=first100#match?by=box&r=b1&b=3938&qty=16&mode=auto&wall=3) or [compare boxes for four PLA Basic spools](https://spoolcrib.pages.dev/compatibility/?utm_source=github&utm_medium=referral&utm_campaign=first100#match?by=spool&r=b1&b=3932&qty=4&mode=auto&wall=3). A millimetre of extra allowance per wall can take the 80 qt layout from sixteen nominal positions to ten. Measure the narrowest span in your actual box.
+
+![Bambu Lab reel widths and capacity changes for four Sterilite models](clearance-study.svg)
+
+### For a shop page or makerspace wiki
+
+[Build a free checker](https://spoolcrib.pages.dev/embed/?utm_source=github&utm_medium=referral&utm_campaign=first100) or use the [copyable HTML and host checklist](EMBED.md). The embedded checker contains no ads, retailer links or analytics. The separate full website includes disclosed affiliate links. The worksheet and matrix remain usable offline.
 
 ## Already have calipers?
 
