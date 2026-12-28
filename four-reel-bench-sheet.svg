@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="190mm" height="250mm" viewBox="0 0 190 250" role="img" aria-labelledby="title desc">
+<title id="title">Four-reel bench sheet</title>
+<desc id="desc">Printable makerspace worksheet for one row of four upright filament spools. Record clear inside dimensions, each rim width and largest diameter. Check all three margins. Includes a 100 mm print control.</desc>
+<defs>
+  <pattern id="hatch" width="1.6" height="1.6" patternUnits="userSpaceOnUse"><path d="M0 1.6 1.6 0" fill="none" stroke="#78968c" stroke-width=".2"/></pattern>
+  <g id="reel" stroke="#143c38" stroke-width=".6">
+    <rect x="0" y="0" width="21" height="21" rx=".8" fill="url(#hatch)"/>
+    <rect x="0" y="-1" width="1.9" height="23" rx=".6" fill="#fff"/>
+    <rect x="19.1" y="-1" width="1.9" height="23" rx=".6" fill="#fff"/>
+  </g>
+  <g id="diam"><circle r="11.5" fill="#f1f4ee" stroke="#143c38" stroke-width=".6"/><circle r="9.3" fill="none" stroke="#78968c" stroke-width=".3"/><circle r="3.4" fill="#fff" stroke="#143c38" stroke-width=".55"/></g>
+  <style>
+    text{font-family:Arial,'DejaVu Sans',sans-serif;fill:#153b38;font-size:3.35px}
+    .cap{font-size:3.15px;font-weight:bold;letter-spacing:.35px}
+    .head{font-size:4.35px;font-weight:bold}
+    .line{stroke:#153b38;stroke-width:.36;fill:none}
+    .rule{stroke:#92a59c;stroke-width:.3;fill:none}
+    .mark{stroke:#a2351a;stroke-width:.48;fill:none}
+    .red{fill:#a2351a;font-weight:bold}
+  </style>
+</defs>
+<rect width="190" height="250" fill="#fff"/>
+<text x="6" y="8" class="cap">SPOOLCRIB   /   MAKERSPACE</text><text x="184" y="8" text-anchor="end" class="cap">ALL DIMENSIONS IN MM</text>
+<text x="5.5" y="21" style="font-size:10px;font-weight:bold;letter-spacing:-.36px">Will four reels fit?</text>
+<text x="6" y="29">Test one upright row. Record the tightest dimensions, then check the closed lid.</text>
+<path d="M6 34H184" class="line"/>
+<text x="6" y="42" class="head">Measure each spool</text>
+<text x="85" y="42" class="head">Measure the clear space</text>
+<use href="#reel" x="11" y="50"/><use href="#diam" x="60" y="60.5"/>
+<path d="M11 48V45M32 48V45M11 46H32M48.5 60.5H71.5M48.5 59V62M71.5 59V62" class="mark"/>
+<text x="21.5" y="78" text-anchor="middle" class="red">Rim width</text>
+<text x="60" y="78" text-anchor="middle" class="red">Diameter</text>
+<text x="85" y="50">Bin ID</text><path d="M100 51H143" class="rule"/>
+<text x="146" y="50">Date</text><path d="M157 51H184" class="rule"/>
+<text x="85" y="58">L   Shortest inside length</text><path d="M154 59H184" class="line"/>
+<text x="85" y="67">W  Narrowest inside width</text><path d="M154 68H184" class="line"/>
+<text x="85" y="76">H   Height below lid or tray</text><path d="M154 77H184" class="line"/>
+<text x="6" y="86">Turn the reel. Include both flanges, bulges and clips. Check bin ribs, taper and lid recesses.</text>
+<text x="6" y="94" class="cap">FOUR OUTSIDE RIM WIDTHS</text><text x="131" y="94" class="cap">LARGEST DIAMETER</text>
+<g class="rule"><path d="M6 98H184V113H6ZM35 98V113M64 98V113M93 98V113M122 98V113"/></g>
+<text x="9" y="104">A</text><text x="38" y="104">B</text><text x="67" y="104">C</text><text x="96" y="104">D</text><text x="131" y="104">Max Ø</text>
+<text x="6" y="123" class="head">Check three clearances</text>
+<text x="6" y="130">Allow 3 mm at each face and 2 mm per gap. All three results must be zero or greater.</text>
+<text x="6" y="136">These are planning allowances. If the result is close, try the actual parts before relying on it.</text>
+<rect x="6" y="141" width="178" height="36" rx="2" fill="#f0f4ee"/>
+<text x="10" y="149" class="cap">LENGTH</text><text x="44" y="149">L − (A + B + C + D) − 12</text><text x="125" y="149">=</text>
+<text x="10" y="160.5" class="cap">WIDTH</text><text x="44" y="160.5">W − Max Ø − 6</text><text x="125" y="160.5">=</text>
+<text x="10" y="172" class="cap">HEIGHT</text><text x="44" y="172">H − Max Ø − 6</text><text x="125" y="172">=</text>
+<path d="M134 150H179M134 161.5H179M134 173H179" class="line"/>
+<text x="6" y="187" class="head">Where a 0.6 mm shortfall hides</text>
+<text x="6" y="194">Sterilite 3932 has a published 279.4 mm inside length. Four 67 mm reels use 268 mm.</text>
+<text x="6" y="201">Two 3 mm ends and three 2 mm gaps add 12 mm. The row needs 280 mm.</text>
+<text x="6" y="209" class="red">279.4 − 280 = −0.6 mm</text><text x="58" y="209">Try four 65 mm rims. Length remaining would be 7.4 mm.</text>
+<text x="6" y="216">Model only. Check width and height again for any replacement reel. Sketches are schematic.</text>
+<path d="M6 223H184" class="rule"/>
+<text x="6" y="230" class="cap">PRINT CONTROL   /   100 MM</text>
+<path class="line" d="M6 239H106M6 235V243M16 237V241M26 237V241M36 237V241M46 237V241M56 236V242M66 237V241M76 237V241M86 237V241M96 237V241M106 235V243"/>
+<text x="113" y="234">Print at 100% with scaling off.</text>
+<text x="113" y="240">Check between the end marks.</text>
+</svg>

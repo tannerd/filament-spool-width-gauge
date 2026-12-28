@@ -1,4 +1,17 @@
-# Filament spool width gauge
+# Filament spool fit kit
+
+**[Print the four-reel bench sheet](four-reel-bench-sheet.svg)** · **[Open the fit matrix in CSV](fit-matrix.csv)** · [JSON data](fit-matrix.json) · [Formulas and field guide](MATRIX.md)
+
+Check 22 bins against 20 spool specifications, then measure the parts in your hands. The 440 comparisons cover three layouts per pairing. The spreadsheet, models and worksheet work offline. These are geometric estimates based on published dimensions. The kit has not been physically tested.
+
+## At the makerspace
+
+1. Save the [bench sheet](four-reel-bench-sheet.svg) and print it on A4 or US Letter in portrait at actual size. Check its 100 mm control line. The reel sketches show measurement directions only.
+2. For each reel, rotate it and find the largest width across the two outside flange faces. Include protruding clips. Record the largest outside diameter too. Use a straightedge on either side if a ruler cannot reach across a flange.
+3. Measure the narrowest interior span along each axis, including any side ribs. Check the closed lid clearance above a tray. Use the worksheet for one row of four, including mixed widths. If there is a fraction of a millimetre to spare, try a physical fit.
+4. For identical reels, filter [the CSV](fit-matrix.csv) by `bin_id` or `reel_id`. Sort by `capacity` to compare layouts. To keep every reel upright, look only at `edge_length` and `edge_width`.
+
+## Print a width gauge
 
 Print a small U-shaped gauge to find out whether your filament spools will fit side by side in a storage bin. The opening checks the full width across both flanges. No supports are designed into the flat shape.
 
@@ -36,7 +49,22 @@ A bin has 11 inches of usable inside length. Four 67 mm spools almost fit when y
 
 Four 67 mm rims would require 280 mm at these settings. That 0.6 mm difference is easy to miss. These margins are adjustable choices. [Check the worked example and sources](https://spoolcrib.pages.dev/guides/sterilite-19-quart/?utm_source=github&utm_medium=referral&utm_campaign=first100).
 
-## How to use it
+The same bin is 209.55 mm wide and 247.65 mm high inside. A 200 mm reel needs 206 mm on both axes with the margins, leaving 3.55 mm across and 41.65 mm above. Only the length fails. The matrix gives three on edge along the length, two across the width or three flat.
+
+### If you need a fourth reel
+
+| Try this change | Row required | Length left |
+| --- | ---: | ---: |
+| Four widths of 67 mm in the original bin | 280 mm | −0.6 mm |
+| Three widths of 67 mm and one of 65 mm | 278 mm | 1.4 mm |
+| Four widths of 65 mm in the original bin | 272 mm | 7.4 mm |
+| Four widths of 67 mm in a 346.075 mm row | 280 mm | 66.075 mm |
+
+All four examples assume a maximum diameter of 200 mm. The mixed row illustrates how to use your own measurements. Leave the margins in place. The [65 mm reel specification](https://recreus.com/en-en/pages/faq) and the [longer bin's inside dimensions](https://www.sterilite.com/product/34-qt-gasket-box/) come from their manufacturers. The [original bin specification](https://www.sterilite.com/product/19-qt-gasket-box/) and [67 mm spool sheet](https://store.bblcdn.com/s7/default/b189de92249a4b9ebed28b8ea1f080f0/Bambu_PLA_Basic_Technical_Data_Sheet.pdf) give the starting dimensions.
+
+Open the [65 mm comparison](https://spoolcrib.pages.dev/?utm_source=github&utm_medium=referral&utm_campaign=first100#plan?r=r1) or the [longer-bin layout](https://spoolcrib.pages.dev/?utm_source=github&utm_medium=referral&utm_campaign=first100#plan?b=3933). For tapered boxes, follow the [inside measurement example](https://spoolcrib.pages.dev/guides/measure-a-storage-bin/?utm_source=github&utm_medium=referral&utm_campaign=first100). For a tray or desiccant holder, see the [clearance example](https://spoolcrib.pages.dev/guides/dry-box-hardware-space/?utm_source=github&utm_medium=referral&utm_campaign=first100).
+
+## Check a printed gauge
 
 1. Print with the broad U face flat on the bed, opening in the XY plane. Import in millimetres and leave scaling at 100%.
 2. Verify the printed gap at the tips and near the base with calipers. The smallest measurement is the one that matters. Label the actual opening on the gauge.
