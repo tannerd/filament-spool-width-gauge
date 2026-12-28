@@ -1,12 +1,27 @@
 # Filament spool fit kit
 
-**[Get all files in one ZIP](https://github.com/tannerd/filament-spool-width-gauge/archive/refs/tags/v1.6.0.zip)** · [Try the 19 qt example](https://spoolcrib.pages.dev/guides/sterilite-19-quart/?utm_source=github&utm_medium=referral&utm_campaign=first100)
+**[Check my reel](https://spoolcrib.pages.dev/accessories/?utm_source=github&utm_medium=referral&utm_campaign=first100)** · [20-reel table](DRYERS.md) · [Dryer CSV](https://github.com/tannerd/filament-spool-width-gauge/releases/download/v1.6.0/Dryer-fit-20-reels.csv) · [Pocket card](https://github.com/tannerd/filament-spool-width-gauge/releases/download/v1.6.0/Dryer-clearance.png) · [All print files](https://github.com/tannerd/filament-spool-width-gauge/archive/refs/tags/v1.6.0.zip)
 
-## Will a rim adapter push this reel over the limit?
+## Will my spool fit after I add a rim ring?
 
-[Compare 20 reels against dryer and storage limits](DRYERS.md) · [Save the measuring card](field-cards/measure-dryer.png) · [Measure a custom assembly](https://spoolcrib.pages.dev/accessories/?utm_source=github&utm_medium=referral&utm_campaign=first100)
+A ring that projects 1 mm beyond the rim all the way around adds 2 mm to the diameter. Measure across both outside edges with the ring installed. Pick a row to change the measurements.
 
-For a printed rim or adapter, measure the whole finished assembly across both axes. Include the values in your design notes using the template in the comparison table. Published size limits alone cannot establish that a modified reel can turn or tolerate heat.
+| One reel, up to 1 kg | Standard PolyDryer | SpacePi X4 |
+| --- | --- | --- |
+| [200 × 67 mm bare](https://spoolcrib.pages.dev/accessories/?utm_source=github&utm_medium=referral&utm_campaign=first100#size=200~67~1~dry) | 5 mm spare across the diameter | At the stated limit |
+| [202 × 67 mm with a 1 mm ring](https://spoolcrib.pages.dev/accessories/?utm_source=github&utm_medium=referral&utm_campaign=first100#size=202~67~1~dry) | 3 mm spare across the diameter | 2 mm over |
+| [202 × 79 mm with side clips](https://spoolcrib.pages.dev/accessories/?utm_source=github&utm_medium=referral&utm_campaign=first100#size=202~79~1~dry) | 1 mm too wide | 2 mm over diameter |
+
+The [standard PolyDryer manual](https://polymaker.com/wp-content/uploads/PolyDryer-User-Manual-1117_20240516.pdf#page=3) lists 205 × 78 mm. [Creality’s X4](https://www.creality.com/products/creality-spacepi-x4) lists 200 × 150 mm. These are single-reel examples. Check load, spindle, lid, free rotation, heat tolerance and the actual bay before use. A designer can [copy the measurement checklist](DRYERS.md) into build notes and include a link to the finished dimensions. SpoolCrib includes disclosed affiliate links.
+
+<details>
+<summary>Show the illustrated measuring card</summary>
+
+<img src="field-cards/measure-dryer.png" width="340" alt="For a 200 by 67 mm reel, subtract the diameter and width separately from the dryer limits.">
+
+</details>
+
+[Check a storage box instead](https://spoolcrib.pages.dev/guides/sterilite-19-quart/?utm_source=github&utm_medium=referral&utm_campaign=first100)
 
 ## Four reels or five? Print the SAMLA and HDX fit bars
 
@@ -72,7 +87,7 @@ Check 25 bins against 20 spool specifications, then measure the parts in your ha
 
 ![CAD projection of the 66.8 mm width gauge, showing all five available jaw sizes and the outer dimensions](width-gauge.png)
 
-Print a small U-shaped gauge to find out whether your filament spools will fit side by side in a storage bin. The opening checks the full width across both flanges. No supports are designed into the flat shape.
+Print a small U-shaped gauge to compare your filament spools against a width limit for a row in a storage bin. The opening checks the full width across both flanges. No supports are designed into the flat shape.
 
 ![A 66.8 mm gauge and a side view showing where to measure a spool](spool-width-guide.png)
 
