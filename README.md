@@ -2,6 +2,12 @@
 
 **[Check my reel](https://spoolcrib.pages.dev/accessories/?utm_source=github&utm_medium=referral&utm_campaign=first100)** · [20-reel table](DRYERS.md) · [Dryer CSV](https://github.com/tannerd/filament-spool-width-gauge/releases/download/v1.6.0/Dryer-fit-20-reels.csv) · [Pocket card](https://github.com/tannerd/filament-spool-width-gauge/releases/download/v1.6.0/Dryer-clearance.png) · [Original v1.6 print files](https://github.com/tannerd/filament-spool-width-gauge/archive/refs/tags/v1.6.0.zip)
 
+## Comparing a dryer listing with a reel you already own?
+
+[Download the two-page fillable worksheet](Dryer-Fit.pdf) and write down the diameter with rings installed, the full width and the spool class. Page one has linked manufacturer limits for the PolyDryer, SpacePi X4 and Box XL. Page two has space for the exact model and seller questions. It works on paper too.
+
+A 200 mm reel with a ring extending 1 mm all the way around becomes 202 mm. [Compare the bare reel](https://spoolcrib.pages.dev/accessories/?utm_source=github&utm_medium=referral&utm_campaign=dryer_card#size=200~67~1~dry) or [check the 202 mm example](https://spoolcrib.pages.dev/accessories/?utm_source=github&utm_medium=referral&utm_campaign=dryer_card#size=202~67~1~dry). Both assume 67 mm total width and a 1 kg spool. A ring can change the width too. Measure both axes and check the actual spindle and lid before buying.
+
 ## Will the base sit flat inside my dry box?
 
 [Print the floor template for your build](https://www.printables.com/model/1985852-dry-box-floor-fit-gauges-for-roller-and-twin-spool) at 100%. Choose [GunplaMark’s roller base](https://www.printables.com/model/952313-filament-dry-box-with-rollers) or [marcel293’s twin holder](https://www.printables.com/model/97443-filament-spool-holder-for-dry-box). Check the 50 mm reference, then set the template on the empty box floor. If it rocks on a rib or curls up a corner, check the base clearance before printing the whole holder. These are digitally checked prototypes. Test the lid separately.
